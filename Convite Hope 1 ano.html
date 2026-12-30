@@ -127,8 +127,8 @@ const HORA     = "14:00";          // ex.: "14:00"
 const LOCAL    = "Bairro das Mahotas";          // ex.: "Salão X, Maputo"
 // ======================
 const $=id=>document.getElementById(id);
-$("hora").textContent="🕒 "+(HORA||"Hora a confirmar");
-$("local").textContent="📍 "+(LOCAL||"Local a confirmar");
+$("hora").textContent="🕒 "+(HORA||"");
+$("local").textContent="📍 "+(LOCAL||"");
 const alvo=new Date("2027-01-09T"+(HORA||"00:00")+":00+02:00").getTime();
 function tick(){
  const r=alvo-Date.now(), x=Math.max(0,r);
